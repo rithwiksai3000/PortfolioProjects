@@ -68,7 +68,6 @@ ORDER BY TotalDeathCount desc;
 
 
 
-
 -- Global Numbers
 -- Here when we use sum(new_deaths) col we encounter a datatype mismatch , so we cast this col as int , but as my dataset is layest i got it as int , but for the tutorial its varchar 
 
@@ -176,6 +175,7 @@ where dea.continent is not null
 --order by 2,3
 
 select * from PercentPopulationDeath
+
 
 
 
